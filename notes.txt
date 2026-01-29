@@ -1,0 +1,12 @@
+Main App Idea:
+ServiceTrack is a full-stack vehicle maintenance tracking application that allows users to manage their vehicles, 
+track service history, and set maintenance reminders.
+
+User Story:
+When a user arrives at ServiceTrack, they can sign up or log in, add one or more vehicles to their profile, 
+look up vehicle details using a third-party API (VIN decoding), create and view maintenance/service records, 
+update or delete existing records, set reminders for upcoming maintenance, and update their account information. 
+Users can also sign out at any time.
+
+Third-Party API:
+NHTSA Vehicle API (VIN decoding / vehicle details)
